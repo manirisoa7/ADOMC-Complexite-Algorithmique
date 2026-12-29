@@ -1,0 +1,58 @@
+
+# =========================
+# Environnement virtuel Python
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# Fichiers Python temporaires
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Fichiers de configuration
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE et éditeurs
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Système d'exploitation
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Tests et couverture
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Distribution Python
+# =========================
+build/
+dist/
+*.egg-info/
